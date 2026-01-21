@@ -1,0 +1,25 @@
+name: assistive_vision
+description: A new Flutter project.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # 用于发送 HTTP 请求
+  http: ^0.13.6
+  # 用于显示 MJPEG 视频流
+  flutter_mjpeg: ^2.0.4
+  # 图标库（可选，使用默认 Material 图标即可）
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true

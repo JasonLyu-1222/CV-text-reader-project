@@ -1,0 +1,9 @@
+torch>=2.0.0
+torchvision
+opencv-python
+ultralytics
+easyocr
+transformers
+pillow
+pyttsx3
+numpy
